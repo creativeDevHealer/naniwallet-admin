@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const BASE_URL = 'http://localhost:3000/api';
+const BASE_URL = 'http://34.223.50.227:3000/api';
 
 // Create axios instance with interceptors
 const api = axios.create({

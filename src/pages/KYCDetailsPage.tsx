@@ -56,7 +56,7 @@ export const KYCDetailsPage: React.FC = () => {
   // Helper function to get image URL with fallback
   const getImageUrl = (imagePath: string) => {
     const cleanPath = imagePath.replace(/\\/g, '/');
-    return `http://localhost:3000/${cleanPath}`;
+    return `http://34.223.50.227:3000/${cleanPath}`;
   };
 
   // Helper function to get API image URL
@@ -66,7 +66,7 @@ export const KYCDetailsPage: React.FC = () => {
     if (pathParts.length >= 2) {
       const folder = pathParts[pathParts.length - 2];
       const filename = pathParts[pathParts.length - 1];
-      return `http://localhost:3000/api/image/${folder}/${filename}`;
+      return `http://34.223.50.227:3000/api/image/${folder}/${filename}`;
     }
     return '';
   };
@@ -85,7 +85,7 @@ export const KYCDetailsPage: React.FC = () => {
         const folder = pathParts[pathParts.length - 2];
         const filename = pathParts[pathParts.length - 1];
         
-        fetch(`http://localhost:3000/api/image/${folder}/${filename}`)
+        fetch(`http://34.223.50.227:3000/api/image/${folder}/${filename}`)
           .then(response => response.blob())
           .then(blob => {
             const url = window.URL.createObjectURL(blob);
@@ -99,7 +99,7 @@ export const KYCDetailsPage: React.FC = () => {
           })
           .catch(error => {
             console.error('Download failed:', error);
-            window.open(`http://localhost:3000/api/image/${folder}/${filename}`, '_blank');
+            window.open(`http://34.223.50.227:3000/api/image/${folder}/${filename}`, '_blank');
           });
       }
     };
@@ -377,7 +377,7 @@ export const KYCDetailsPage: React.FC = () => {
                         const filename = pathParts[pathParts.length - 1];
                         
                         // Use fetch to download via API endpoint
-                        fetch(`http://localhost:3000/api/image/${folder}/${filename}`)
+                        fetch(`http://34.223.50.227:3000/api/image/${folder}/${filename}`)
                           .then(response => response.blob())
                           .then(blob => {
                             const url = window.URL.createObjectURL(blob);
@@ -392,7 +392,7 @@ export const KYCDetailsPage: React.FC = () => {
                           .catch(error => {
                             console.error('Download failed:', error);
                             // Fallback: open in new tab
-                            window.open(`http://localhost:3000/api/image/${folder}/${filename}`, '_blank');
+                            window.open(`http://34.223.50.227:3000/api/image/${folder}/${filename}`, '_blank');
                           });
                       }
                     }}
@@ -451,7 +451,7 @@ export const KYCDetailsPage: React.FC = () => {
                         const filename = pathParts[pathParts.length - 1];
                         
                         // Use fetch to download via API endpoint
-                        fetch(`http://localhost:3000/api/image/${folder}/${filename}`)
+                        fetch(`http://34.223.50.227:3000/api/image/${folder}/${filename}`)
                           .then(response => response.blob())
                           .then(blob => {
                             const url = window.URL.createObjectURL(blob);
@@ -466,7 +466,7 @@ export const KYCDetailsPage: React.FC = () => {
                           .catch(error => {
                             console.error('Download failed:', error);
                             // Fallback: open in new tab
-                            window.open(`http://localhost:3000/api/image/${folder}/${filename}`, '_blank');
+                            window.open(`http://34.223.50.227:3000/api/image/${folder}/${filename}`, '_blank');
                           });
                       }
                     }}
