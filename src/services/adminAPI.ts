@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const BASE_URL = 'http://34.223.50.227:3000/api';
+const BASE_URL = 'https://pm4e1y0uu4w9i0-6000.proxy.runpod.net';
 
 // Create axios instance with interceptors
 const api = axios.create({
